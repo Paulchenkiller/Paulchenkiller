@@ -1,16 +1,22 @@
-## Hi there 👋 🌱
+# Hi there, I'm Paulchenkiller 👋
 
-<!--
-**Paulchenkiller/Paulchenkiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 📈 GitHub Stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Paulchenkiller's GitHub stats](https://github-readme-stats.vercel.app/api?username=Paulchenkiller&show_icons=true&theme=radical)
+
+## 🏆 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Paulchenkiller&layout=compact&theme=radical)
+
+## 🛠 Tech Stack
+
+<!-- Add your tech stack badges here (e.g., from shields.io) -->
+- [Your Tech Stack Here]
+
+## 📫 How to reach me
+
+- Email: [your-email@example.com]
+- LinkedIn: [Your LinkedIn Profile]
+- Twitter: [Your Twitter Handle]
