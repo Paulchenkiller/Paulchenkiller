@@ -1,6 +1,6 @@
 ## Hi there 👋 🌱
 
-(Check it out)]https://blattnetz.de]
+[Check it out](https://blattnetz.de)
 
 <!--
 **Paulchenkiller/Paulchenkiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
